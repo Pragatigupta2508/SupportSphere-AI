@@ -119,7 +119,7 @@ Generate a natural customer support response.
     return NextResponse.json({
       intent,
       response:
-        "⚠️ SupportSphere AI is currently experiencing high traffic. Please try again in a minute.",
+        "⚠️ AI responses are temporarily unavailable due to API limits. Please try again later.",
     });
   }
 
